@@ -1,11 +1,13 @@
+# Local preview. The homelab uses deploy/compose.yaml.
 services:
   jekyll:
+    build:
+      context: .
+      target: dev
     image: becdetatcom
     platform: linux/amd64
     ports:
       - "4050:4000"
+      - "35729:35729" # live reload
     volumes:
-      - .:/srv/jekyll
-
-
-
+      - .:/site

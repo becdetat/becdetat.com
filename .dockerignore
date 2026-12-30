@@ -1,0 +1,10 @@
+.git
+.github
+.agents
+.claude
+.jekyll-cache
+_site
+node_modules
+docs
+CNAME
+deploy/compose.yaml

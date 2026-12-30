@@ -1,0 +1,10 @@
+# Runs the published site on the homelab. Copy this file to the server.
+services:
+  becdetat-com:
+    # To roll back, replace "latest" with an older tag, e.g. sha-b2dab7a.
+    image: ghcr.io/becdetat/becdetat.com:latest
+    container_name: becdetat-com
+    restart: unless-stopped
+    ports:
+      # Only cloudflared, running on the host, needs to reach this.
+      - "127.0.0.1:3131:80"

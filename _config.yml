@@ -13,3 +13,22 @@ plugins:
 
 dependencies:
   - liquid
+
+exclude:
+  - CLAUDE.md
+  - AGENTS.md
+  - GLOSSARY.md
+  - docs/
+  - README.md
+  - Dockerfile
+  - docker-compose.yaml
+  - deploy/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - package.json
+  - package-lock.json
+  - skills-lock.json
+  - build-and-watch.sh
+  - serve.bat
+  - becdetat.com.code-workspace
